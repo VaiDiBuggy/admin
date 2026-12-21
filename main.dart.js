@@ -57184,7 +57184,7 @@ J.aU(k,"status",g.a)
 i=B.c.N(l.a.a).length===0?null:B.c.N(l.a.a)
 J.aU(k,"resolucao_obs",i)
 g=g.a
-if(g==="RESOLVIDA"||g==="DESCARTADA")J.aU(k,"resolvida_em",new A.cC(Date.now(),0,!1).EA().ty())
+if(g==="RESOLVIDA"||g==="DESCARTADA")J.aU(k,"resolvido_em",new A.cC(Date.now(),0,!1).EA().ty())
 s=8
 return A.m(f.c5(k).cl("id",a.h(0,"id")),$async$xE)
 case 8:s=9
